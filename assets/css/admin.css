@@ -1,0 +1,264 @@
+/* ==========================================================================
+   Alt Wizard For WordPress — Admin styles
+   ========================================================================== */
+
+/* Wrap -------------------------------------------------------------------- */
+.alt-wizard-wrap {
+	max-width: 1400px;
+}
+
+.alt-wizard-wrap h1 {
+	margin-bottom: 1rem;
+}
+
+/* Filter bar -------------------------------------------------------------- */
+.aw-filter-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 1.25rem;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	padding: 14px 16px;
+	margin-bottom: 1.25rem;
+}
+
+.aw-filter-group {
+	border: none;
+	margin: 0;
+	padding: 0;
+}
+
+.aw-filter-group legend {
+	font-weight: 600;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #50575e;
+	margin-bottom: 6px;
+	padding: 0;
+}
+
+.aw-radio-label,
+.aw-checkbox-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	margin-right: 10px;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+.aw-radio-label.is-active {
+	font-weight: 600;
+	color: #2271b1;
+}
+
+/* Toolbar ----------------------------------------------------------------- */
+.aw-toolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 10px;
+}
+
+.aw-summary {
+	font-size: 13px;
+	color: #50575e;
+}
+
+.aw-bulk-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.aw-select-all-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	font-size: 13px;
+	cursor: pointer;
+	margin-right: 4px;
+}
+
+.aw-bulk-status {
+	font-size: 13px;
+	min-width: 180px;
+}
+
+/* Table ------------------------------------------------------------------- */
+.aw-table {
+	border-collapse: collapse;
+	table-layout: fixed;
+}
+
+.aw-table thead th {
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #50575e;
+	padding: 8px 12px;
+}
+
+.aw-table tbody tr {
+	transition: background-color 0.15s ease;
+}
+
+.aw-table tbody tr:hover {
+	background-color: #f6f7f7;
+}
+
+/* Column widths */
+.aw-col-check   { width: 36px;  text-align: center; }
+.aw-col-thumb   { width: 96px; }
+.aw-col-info    { width: 22%; }
+.aw-col-alt     { } /* takes remaining space */
+.aw-col-actions { width: 160px; white-space: nowrap; }
+
+.aw-table td {
+	padding: 10px 12px;
+	vertical-align: middle;
+}
+
+/* Thumbnail */
+.aw-thumb {
+	display: block;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	border-radius: 3px;
+	border: 1px solid #dcdcde;
+}
+
+/* File info */
+.aw-filename {
+	display: block;
+	font-size: 13px;
+	word-break: break-all;
+	margin-bottom: 3px;
+}
+
+.aw-filename a {
+	text-decoration: none;
+}
+
+.aw-filename a:hover {
+	text-decoration: underline;
+}
+
+.aw-dimensions {
+	display: block;
+	font-size: 11px;
+	color: #787c82;
+	margin-bottom: 5px;
+}
+
+/* Alt text input */
+.aw-alt-input {
+	width: 100%;
+	min-height: 52px;
+	resize: vertical;
+	font-size: 13px;
+	padding: 6px 8px;
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+	box-sizing: border-box;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.aw-alt-input:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: none;
+}
+
+/* Dirty state — user has typed but not saved */
+.aw-row.is-dirty .aw-alt-input {
+	border-color: #dba617;
+	box-shadow: 0 0 0 1px #dba617;
+}
+
+/* Row status message */
+.aw-row-status {
+	display: block;
+	margin-top: 4px;
+	font-size: 12px;
+	min-height: 16px;
+	font-weight: 600;
+}
+
+.aw-row-status.is-saving  { color: #787c82; }
+.aw-row-status.is-saved   { color: #008a00; }
+.aw-row-status.is-error   { color: #cc1818; }
+.aw-row-status.is-reverted{ color: #787c82; }
+
+/* Bulk status */
+.aw-bulk-status.is-saving  { color: #787c82; }
+.aw-bulk-status.is-saved   { color: #008a00; }
+.aw-bulk-status.is-error   { color: #cc1818; }
+.aw-bulk-status.is-reverted{ color: #787c82; }
+
+/* Row-level error highlight */
+.aw-row.has-save-error td {
+	background-color: #fcf0f1;
+}
+
+/* Action buttons */
+.aw-col-actions .button {
+	display: block;
+	width: 100%;
+	margin-bottom: 6px;
+	text-align: center;
+}
+
+.aw-col-actions .button:last-child {
+	margin-bottom: 0;
+}
+
+/* Badges ------------------------------------------------------------------ */
+.aw-badge {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 7px;
+	border-radius: 9px;
+	line-height: 1.4;
+}
+
+.aw-badge--ok {
+	background: #edfaef;
+	color: #1a7e2c;
+	border: 1px solid #b3dab8;
+}
+
+.aw-badge--missing {
+	background: #fcf0f1;
+	color: #8a1a1a;
+	border: 1px solid #ddb3b3;
+}
+
+/* Pagination -------------------------------------------------------------- */
+.aw-pagination {
+	margin-top: 12px;
+	text-align: right;
+}
+
+.aw-pagination .tablenav-pages {
+	float: none;
+}
+
+/* No results -------------------------------------------------------------- */
+.aw-no-results {
+	padding: 24px;
+	text-align: center;
+	color: #50575e;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+}
