@@ -1,5 +1,7 @@
 # Alt Wizard For WordPress
 
+> **Experimental plugin.** Back up your WordPress installation before activating or running any of this plugin's code. All responsibility for any issues, data loss, or damage rests solely with the person who installs and uses the plugin.
+
 Manage alt text for every image in your media library from one place. Browse, filter, and edit alt text inline — individually or in bulk — without opening each attachment separately.
 
 ## Requirements
